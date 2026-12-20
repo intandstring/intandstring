@@ -22,4 +22,4 @@ Java, Spring Boot, Spring Cloud Function, PostgreSQL, Flyway, Azure Functions, S
 
 ## Elsewhere
 
-[intandstring.com](https://intandstring.com) · [LinkedIn](https://www.linkedin.com/in/aavc311)
+[LinkedIn](https://www.linkedin.com/in/aavc311)
