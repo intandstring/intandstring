@@ -3,7 +3,7 @@
 Backend engineer in New Taipei City, Taiwan. I build Java services and event-driven pipelines that move large files and large datasets reliably.
 
 - **Now:** Senior Software Engineer at Perceptive (via WITS). A serverless medical imaging upload platform on Azure, live at 400+ clinical sites with 60,000+ submissions.
-- **Before:** Four years at TomTom building the map data adapters behind in-car navigation for automotive OEMs, in Java and C++.
+- **Before:** Four years at TomTom building the map data adapters behind in-car navigation for automotive OEMs in Java, plus C++ work on the navigation engine codebases.
 - **Looking for:** Backend and platform engineering roles, remote or in Taiwan.
 
 ## Projects
